@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fay — Graphic Designer</title>
+<title>فيّ | تصميم جرافيك</title>
 <link rel="icon" type="image/webp" href="fay-character.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#010736;font-family:'Kanit',sans-serif;-webkit-font-smoothing:antialiased}
+html,body{background:#010736;font-family:'Alexandria',sans-serif;-webkit-font-smoothing:antialiased}
+button{font-family:inherit}
 main{overflow-x:clip;background:#010736}
 a{text-decoration:none}
 img,video{display:block}
@@ -20,19 +22,19 @@ img,video{display:block}
 /* hero */
 .hero{position:relative;height:100vh;height:100svh;display:flex;flex-direction:column;overflow-x:clip}
 .nav{position:relative;z-index:20;display:flex;justify-content:space-between;padding:24px 24px 0}
-.nav a{color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;transition:opacity .2s}
+.nav a{color:#D7E2EA;font-weight:500;font-size:.95rem;transition:opacity .2s}
 .nav a:hover{opacity:.7}
 .hwrap{position:relative;z-index:0;overflow:hidden}
-.hero h1{font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1;white-space:nowrap;width:100%;text-align:center;font-size:14vw;margin-top:24px}
+.hero h1{font-weight:900;line-height:1.35;padding:.22em 0 .4em;white-space:nowrap;width:100%;text-align:center;font-size:12.5vw;margin-top:0}
 .char{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:10;width:280px;pointer-events:none}
 .char img{width:100%;height:auto;object-fit:contain;user-select:none}
 .magnet{will-change:transform}
-.hbar{position:relative;z-index:20;margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;padding:0 24px 28px}
-.hbar p{color:#D7E2EA;font-weight:300;text-transform:uppercase;letter-spacing:.05em;line-height:1.25;font-size:clamp(.75rem,1.4vw,1.5rem);max-width:160px}
-.cbtn{display:inline-block;border-radius:9999px;color:#fff;font-weight:500;text-transform:uppercase;letter-spacing:.05em;padding:12px 32px;font-size:.75rem;background:linear-gradient(123deg,#18011F 7%,#B600A8 37%,#7621B0 72%,#BE4C00 100%);box-shadow:0 4px 4px rgba(181,1,167,.25),4px 4px 12px #7721B1 inset;outline:2px solid #fff;outline-offset:-3px;transition:transform .2s}
+.hbar{position:relative;z-index:20;margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:0 24px 28px}
+.hbar p{color:#D7E2EA;font-weight:300;line-height:1.7;font-size:clamp(.8rem,1.3vw,1.3rem);max-width:170px}
+.cbtn{display:inline-block;border-radius:9999px;color:#fff;font-weight:500;padding:12px 32px;font-size:.85rem;background:linear-gradient(123deg,#18011F 7%,#B600A8 37%,#7621B0 72%,#BE4C00 100%);box-shadow:0 4px 4px rgba(181,1,167,.25),4px 4px 12px #7721B1 inset;outline:2px solid #fff;outline-offset:-3px;transition:transform .2s;white-space:nowrap}
 .cbtn:hover{transform:scale(1.03)}
 /* marquee */
-.marquee{background:#0C0C0C;padding:96px 0 40px;overflow:hidden}
+.marquee{background:#0C0C0C;padding:96px 0 40px;overflow:hidden;direction:ltr}
 .rows{display:flex;flex-direction:column;gap:12px}
 .row{display:flex;gap:12px;width:max-content;will-change:transform}
 .row img{width:420px;height:270px;border-radius:16px;object-fit:cover;flex-shrink:0}
@@ -40,121 +42,250 @@ img,video{display:block}
 .about{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#010736;padding:80px 20px;overflow:hidden}
 .ab-in{position:relative;z-index:10;display:flex;flex-direction:column;align-items:center;gap:64px}
 .ab-top{display:flex;flex-direction:column;align-items:center;gap:40px}
-.h2{font-weight:900;text-transform:uppercase;text-align:center;letter-spacing:-.025em;line-height:1;font-size:clamp(3rem,12vw,160px)}
-.atext{color:#D7E2EA;font-weight:500;text-align:center;line-height:1.625;max-width:560px;font-size:clamp(1rem,2vw,1.35rem)}
-.atext .w{display:inline-block;white-space:nowrap}
-.atext .c{position:relative}
-.atext .c .ph{opacity:0}
-.atext .c .an{position:absolute;left:0;top:0;opacity:.2}
-.deco{position:absolute;pointer-events:none;border-radius:50%;filter:blur(.3px)}
+.h2{font-weight:900;text-align:center;line-height:1.45;padding-bottom:.3em;font-size:clamp(3rem,10vw,136px)}
+.atext{color:#D7E2EA;font-weight:500;text-align:center;line-height:2;max-width:620px;font-size:clamp(1rem,2vw,1.35rem)}
+.atext .w{opacity:.2}
 /* services */
 .services{background:#fff;border-radius:40px 40px 0 0;padding:80px 20px}
-.services .h2{color:#0C0C0C;margin-bottom:64px}
+.services .h2{color:#0C0C0C;margin-bottom:48px}
 .slist{max-width:64rem;margin:0 auto}
 .sitem{display:flex;align-items:flex-start;gap:24px;padding:32px 0;border-bottom:1px solid rgba(12,12,12,.15)}
 .sitem:first-child{border-top:1px solid rgba(12,12,12,.15)}
-.snum{font-weight:900;line-height:1;color:#0C0C0C;flex-shrink:0;font-size:clamp(3rem,10vw,140px)}
+.snum{font-weight:900;line-height:1;color:#0C0C0C;flex-shrink:0;font-size:clamp(3rem,9vw,124px)}
 .sbody{display:flex;flex-direction:column;gap:8px;padding-top:4px}
-.sbody h3{font-weight:500;text-transform:uppercase;color:#0C0C0C;font-size:clamp(1rem,2.2vw,2.1rem)}
-.sbody p{font-weight:300;line-height:1.625;max-width:42rem;color:#0C0C0C;opacity:.6;font-size:clamp(.85rem,1.6vw,1.25rem)}
+.sbody h3{font-weight:600;line-height:1.5;color:#0C0C0C;font-size:clamp(1.05rem,2.1vw,1.9rem)}
+.sbody p{font-weight:300;line-height:1.9;max-width:42rem;color:#0C0C0C;opacity:.7;font-size:clamp(.88rem,1.5vw,1.15rem)}
 /* projects */
 .projects{position:relative;z-index:10;background:#0C0C0C;border-radius:40px 40px 0 0;margin-top:-40px;padding:80px 16px 80px}
-.projects .h2{margin-bottom:48px}
+.projects .h2{margin-bottom:40px}
 .cards{max-width:80rem;margin:0 auto}
 .cwrap{height:85vh;position:sticky;top:96px}
 .card{position:relative;background:#0C0C0C;padding:16px;border-radius:40px;border:2px solid #D7E2EA;transform-origin:top center;will-change:transform}
 .ctop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;padding:0 8px}
 .cl{display:flex;align-items:center;gap:16px;min-width:0;flex:1 1 320px}
-.cnum{font-weight:900;line-height:1;flex-shrink:0;font-size:clamp(2.5rem,7vw,100px)}
+.cnum{font-weight:900;line-height:1.1;flex-shrink:0;font-size:clamp(2.5rem,6.4vw,92px)}
 .cmeta{display:flex;flex-direction:column;gap:4px;min-width:0}
-.ccat{color:#D7E2EA;font-weight:300;text-transform:uppercase;letter-spacing:.05em;opacity:.6;font-size:.75rem}
-.cname{color:#D7E2EA;font-weight:500;text-transform:uppercase;line-height:1.25;font-size:clamp(1rem,2.2vw,2.1rem)}
-.cdesc{color:#D7E2EA;font-weight:300;line-height:1.6;opacity:.6;max-width:42rem;font-size:clamp(.8rem,1.2vw,1rem)}
-.lbtn{display:inline-flex;align-items:center;gap:8px;border-radius:9999px;border:2px solid #D7E2EA;color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.05em;padding:12px 32px;font-size:.875rem;white-space:nowrap;transition:background .2s}
+.ccat{color:#D7E2EA;font-weight:300;opacity:.65;font-size:.78rem}
+.cname{color:#D7E2EA;font-weight:600;line-height:1.5;font-size:clamp(1.05rem,2vw,1.8rem)}
+.cdesc{color:#D7E2EA;font-weight:300;line-height:1.8;opacity:.7;max-width:42rem;font-size:clamp(.8rem,1.1vw,.95rem)}
+.lbtn{display:inline-flex;align-items:center;gap:8px;border-radius:9999px;border:2px solid #D7E2EA;color:#D7E2EA;font-weight:500;padding:12px 32px;font-size:.875rem;white-space:nowrap;transition:background .2s;cursor:pointer;background:none}
 .lbtn:hover{background:rgba(215,226,234,.1)}
 .grid{display:flex;gap:12px}
 .gl{display:flex;flex-direction:column;gap:12px;width:40%}
 .gr{width:60%}
-.m{width:100%;border-radius:40px;object-fit:cover}
+.m{width:100%;border-radius:28px}
 .t1{height:clamp(130px,16vw,230px)}
 .t2{height:clamp(160px,22vw,340px)}
 .tt{height:calc(clamp(130px,16vw,230px) + clamp(160px,22vw,340px) + 12px)}
 @media(min-width:640px){
- .hero h1{font-size:15vw;margin-top:16px}
+ .hero h1{font-size:12vw}
  .char{width:360px;top:auto;bottom:0;transform:translateX(-50%)}
- .hbar{padding-bottom:32px}.hbar p{max-width:220px}
- .cbtn{padding:14px 40px;font-size:.875rem}
+ .hbar{padding-bottom:32px}.hbar p{max-width:230px}
+ .cbtn{padding:14px 40px;font-size:.95rem}
  .marquee{padding-top:128px}
- .about{padding:80px 32px}.ab-in{gap:80px}.ab-top{gap:56px}
- .services{border-radius:50px 50px 0 0;padding:96px 32px}.services .h2{margin-bottom:80px}
+ .about{padding:80px 32px}.ab-in{gap:72px}.ab-top{gap:48px}
+ .services{border-radius:50px 50px 0 0;padding:96px 32px}.services .h2{margin-bottom:64px}
  .sitem{gap:40px;padding:40px 0}.sbody{gap:12px;padding-top:12px}
- .projects{border-radius:50px 50px 0 0;margin-top:-48px;padding:96px 32px 80px}.projects .h2{margin-bottom:64px}
- .card{padding:24px;border-radius:50px}.m{border-radius:50px}
+ .projects{border-radius:50px 50px 0 0;margin-top:-48px;padding:96px 32px 80px}.projects .h2{margin-bottom:56px}
+ .card{padding:24px;border-radius:50px}.m{border-radius:36px}
  .ccat{font-size:.875rem}.lbtn{padding:14px 40px;font-size:1rem}.cl{gap:24px}.ctop{gap:24px;margin-bottom:24px;padding:0 16px}
 }
 @media(min-width:768px){
- .nav{padding:32px 40px 0}.nav a{font-size:1.125rem}
- .hero h1{font-size:16vw;margin-top:-20px}
+ .nav{padding:32px 40px 0}.nav a{font-size:1.1rem}
  .char{width:440px}
- .hbar{padding:0 40px 40px}.hbar p{max-width:260px}
- .cbtn{padding:16px 48px;font-size:1rem}
+ .hbar{padding:0 40px 40px}.hbar p{max-width:290px}
+ .cbtn{padding:16px 48px;font-size:1.05rem}
  .marquee{padding-top:160px}
- .about{padding:80px 40px}.ab-in{gap:96px}.ab-top{gap:64px}
- .services{border-radius:60px 60px 0 0;padding:128px 40px}.services .h2{margin-bottom:112px}
+ .about{padding:80px 40px}.ab-in{gap:80px}.ab-top{gap:56px}
+ .services{border-radius:60px 60px 0 0;padding:112px 40px}.services .h2{margin-bottom:88px}
  .sitem{gap:56px;padding:48px 0}
- .projects{border-radius:60px 60px 0 0;margin-top:-56px;padding:128px 40px 80px}.projects .h2{margin-bottom:80px}
+ .projects{border-radius:60px 60px 0 0;margin-top:-56px;padding:112px 40px 80px}.projects .h2{margin-bottom:64px}
  .cwrap{top:128px}
- .card{padding:32px;border-radius:60px}.m{border-radius:60px}.cl{gap:32px}.ctop{margin-bottom:32px}
+ .card{padding:32px;border-radius:60px}.cl{gap:32px}.ctop{margin-bottom:28px}
 }
-@media(min-width:1024px){
- .nav a{font-size:1.4rem}
- .hero h1{font-size:17.5vw}
- .char{width:520px}
-}
+@media(min-width:1024px){.nav a{font-size:1.3rem}.char{width:520px}}
+
+/* ===== mockups ===== */
+.sc{position:relative;container-type:size;overflow:hidden;display:flex;align-items:center;justify-content:center;direction:ltr;isolation:isolate}
+.sc img{cursor:zoom-in}
+.sc::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;background:radial-gradient(120% 100% at 30% 0%,rgba(255,255,255,.10),transparent 45%),radial-gradient(120% 120% at 50% 40%,transparent 55%,rgba(0,0,0,.35))}
+.b-space{background:radial-gradient(90% 80% at 50% 25%,#34507f,#131d3c 60%,#0a1024)}
+.b-stone{background:linear-gradient(#b9bcc2 0 58%,#93979f 58% 100%)}
+.b-desk{background:linear-gradient(135deg,#c9ccd1,#9a9ea6)}
+.b-grass{background:radial-gradient(90% 80% at 50% 30%,#8fc977,#3f7a3b 65%,#23491f)}
+.b-wall{background:linear-gradient(#a9abc9 0 86%,#6f6c8c 86% 87%,#54516e 87%)}
+.b-violet{background:radial-gradient(90% 90% at 50% 25%,#8f90bb,#4a4a78 70%,#33335a)}
+.b-night{background:linear-gradient(#16244a 0,#35538a 80%,#262b38 80%,#171a23)}
+.b-blue{background:radial-gradient(90% 90% at 50% 25%,#7fa3dc,#3a5c96 70%,#27416f)}
+/* open book */
+.bk{position:relative;width:min(88cqw,176cqh);aspect-ratio:1600/659;transform:perspective(160cqw) rotateX(20deg);background:#1b1c20;border-radius:.6cqw;padding:.7cqw .8cqw;box-shadow:0 .5cqw 0 #0b0b0d,0 5cqw 6cqw -1cqw rgba(0,0,0,.6)}
+.bk::before{content:"";position:absolute;inset:.35cqw .3cqw .1cqw;border-radius:.4cqw;background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#bdb9ae 1px 2px)}
+.bk img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:.3cqw}
+.bk::after{content:"";position:absolute;inset:.7cqw .8cqw;pointer-events:none;background:linear-gradient(90deg,transparent 38%,rgba(255,255,255,.07) 47%,rgba(0,0,0,.18) 49.3%,rgba(0,0,0,.6) 50%,rgba(0,0,0,.18) 50.7%,rgba(255,255,255,.1) 53%,transparent 62%)}
+/* hardcover */
+.hc{--w:min(56cqw,84cqh);--h:calc(var(--w)*.77);--d:calc(var(--w)*.09);position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:perspective(calc(var(--w)*3.5)) rotateX(-16deg) rotateY(-30deg)}
+.hc>*{position:absolute}
+.hc img{inset:0;width:100%;height:100%;object-fit:cover;transform:translateZ(calc(var(--d)/2));border-radius:2px}
+.hc .sp{top:0;height:100%;width:var(--d);right:calc(var(--d)/-2);background:linear-gradient(90deg,#20263a,#3a425c 40%,#1a2032);transform:rotateY(90deg)}
+.hc .tp{left:1%;width:98%;height:var(--d);top:calc(var(--d)/-2 + 1px);background:repeating-linear-gradient(0deg,#fbf8f0 0 1px,#c9c4b6 1px 2px);transform:rotateX(90deg)}
+.hc .sh{left:-4%;width:112%;height:60%;bottom:-30%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);transform:rotateX(90deg)}
+/* phone / tablet / laptop */
+.ph{position:relative;height:90cqh;aspect-ratio:812/1425;background:#08090b;border-radius:5.5cqh;padding:1.5cqh;box-shadow:0 0 0 .35cqh #6c727d,0 0 0 .6cqh #23262c,0 4cqh 6cqh rgba(0,0,0,.6)}
+.ph video,.ph img{width:100%;height:100%;object-fit:cover;border-radius:4.2cqh;background:#000}
+.ph i{position:absolute;top:3cqh;left:50%;transform:translateX(-50%);width:22%;height:2.4cqh;border-radius:9cqh;background:#000;z-index:2}
+.tb{position:relative;height:min(84cqh,100cqw);aspect-ratio:1135/1560;background:#0d0e11;border-radius:3.4cqh;padding:2.6cqh;transform:rotate(-7deg);box-shadow:0 0 0 .4cqh #8b919b,1.5cqh 4cqh 6cqh rgba(0,0,0,.5)}
+.tb img{width:100%;height:100%;object-fit:cover;border-radius:1.2cqh}
+.pen{position:absolute;z-index:3;width:2.2cqh;height:62cqh;border-radius:2cqh 2cqh 0 0;background:linear-gradient(90deg,#cfd3da,#fff 45%,#aeb3bc);left:calc(50% + min(42cqh,40cqw));top:22cqh;transform:rotate(9deg);box-shadow:1cqh 1.5cqh 2cqh rgba(0,0,0,.35)}
+.pen::after{content:"";position:absolute;top:100%;left:0;border:1.1cqh solid transparent;border-top:4cqh solid #d9dce2;border-bottom:0}
+.lp{display:flex;flex-direction:column;align-items:center;width:min(80cqw,132cqh)}
+.lp .scr{width:86%;aspect-ratio:16/10;background:#26283f;border:1.1cqw solid #0b0c10;border-radius:1.6cqw 1.6cqw 0 0;display:flex;align-items:center;overflow:hidden;box-shadow:0 0 0 .2cqw #747a86}
+.lp img{width:100%;height:auto}
+.lp .bs{width:100%;height:2.4cqw;border-radius:.3cqw .3cqw 2cqw 2cqw;background:linear-gradient(#dfe2e7,#8c919b);position:relative;box-shadow:0 3cqw 4cqw rgba(0,0,0,.5)}
+.lp .bs::before{content:"";position:absolute;left:43%;width:14%;height:.8cqw;background:#9da2ab;border-radius:0 0 1cqw 1cqw}
+/* framed poster on wall */
+.fr{position:relative;height:80cqh;margin-top:-5cqh;aspect-ratio:1230/1706;background:linear-gradient(135deg,#2b2320,#14100e);padding:1.5cqh;box-shadow:1cqh 1.6cqh 1.5cqh rgba(0,0,0,.35),4cqh 6cqh 7cqh rgba(20,18,50,.5)}
+.fr>div{background:#f5f3ee;height:100%;padding:2.6cqh;box-shadow:inset 0 .5cqh 1cqh rgba(0,0,0,.35)}
+.fr img{width:100%;height:100%;object-fit:cover}
+.fr::after,.mp .gl2{content:"";position:absolute;inset:1.5cqh;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.2) 0,rgba(255,255,255,.05) 28%,transparent 28.4%)}
+/* street light box */
+.mp{position:relative;height:84cqh;margin-top:-3cqh;aspect-ratio:1190/1720;background:linear-gradient(90deg,#4b515c,#1f232b 12% 88%,#4b515c);border-radius:1.4cqh;padding:2.6cqh 2.4cqh 5cqh;box-shadow:0 0 14cqh rgba(150,190,255,.45),0 3cqh 5cqh rgba(0,0,0,.5)}
+.mp img{width:100%;height:100%;object-fit:cover;border-radius:.4cqh;filter:brightness(1.12)}
+.mp .gl2{inset:2.6cqh 2.4cqh 5cqh}
+.mp::before,.mp::after{content:"";position:absolute;top:100%;width:5%;height:7cqh;background:linear-gradient(90deg,#4b515c,#15181e)}
+.mp::before{left:14%}.mp::after{right:14%}
+/* photo prints */
+.pr{display:flex;align-items:center;justify-content:center;gap:3cqw;width:100%;height:100%}
+.pr img{height:80cqh;width:auto;max-width:78cqw;border:1.8cqh solid #fbfaf7;border-bottom-width:5cqh;box-shadow:.6cqh 1cqh 1.4cqh rgba(0,0,0,.35),2cqh 4cqh 5cqh rgba(0,0,0,.35);transform:rotate(-3deg);object-fit:cover}
+.pr img+img{transform:rotate(3.5deg) translateY(2cqh)}
+.pr.two img{max-width:44cqw}
+/* paper sheets */
+.pp{display:flex;align-items:center;justify-content:center;gap:4cqw;width:100%;height:100%}
+.pp span{display:block;background:#fff;padding:1.5cqw;box-shadow:.3cqw .5cqw .7cqw rgba(0,0,0,.25),1.4cqw 2.4cqw 4cqw rgba(0,0,0,.35);transform:rotate(-2.5deg)}
+.pp span+span{transform:rotate(3deg)}
+.pp img{display:block;max-width:80cqw;max-height:78cqh;width:auto;height:auto}
+.pp.two img{max-width:40cqw}
+/* cutting mat */
+.b-mat{background-color:#23605a;background-image:linear-gradient(rgba(255,255,255,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.28) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.1) 1px,transparent 1px);background-size:15cqw 15cqw,15cqw 15cqw,3cqw 3cqw,3cqw 3cqw;background-size:60px 60px,60px 60px,12px 12px,12px 12px}
+/* 3D cube wrapped with the real dieline */
+.cb{--s:min(40cqw,50cqh);width:var(--s);height:var(--s);position:relative;transform-style:preserve-3d;animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{from{transform:perspective(calc(var(--s)*5)) rotateX(-24deg) rotateY(-52deg)}to{transform:perspective(calc(var(--s)*5)) rotateX(-24deg) rotateY(-22deg)}}
+.cb b{position:absolute;inset:0;background:url(minecraft-pack-dieline-outside.webp) no-repeat;background-size:calc(var(--s)*4.964) auto;background-position:calc(var(--s)*var(--x)*-1) calc(var(--s)*var(--y)*-1);backface-visibility:hidden}
+.cb b::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,var(--k,0))}
+.cb .f{--x:.604;--y:1.345;transform:translateZ(calc(var(--s)/2)) rotate(90deg)}
+.cb .r{--x:.625;--y:.35;--k:.22;transform:rotateY(90deg) translateZ(calc(var(--s)/2)) rotate(90deg)}
+.cb .t{--x:3.61;--y:1.345;transform:rotateX(90deg) translateZ(calc(var(--s)/2)) rotate(90deg)}
+.cb u{position:absolute;inset:-35%;transform:rotateX(90deg) translateZ(calc(var(--s)/-2));background:radial-gradient(closest-side,rgba(0,0,0,.65) 45%,transparent)}
+/* opened box with the illustration inside its lid */
+.bx{--w:min(60cqw,78cqh);--h:calc(var(--w)*.695);--d:calc(var(--w)*.34);--e:calc(var(--w)*.17);position:relative;width:var(--w);height:var(--h);margin-top:calc(var(--w)*-.24);transform-style:preserve-3d;transform:perspective(calc(var(--w)*2.6)) rotateX(-20deg) rotateY(-16deg)}
+.bx>*{position:absolute;left:0;width:100%}
+.bx img{top:0;height:100%;object-fit:cover;border:calc(var(--w)*.012) solid #17181c;transform-origin:50% 100%;transform:rotateX(4deg)}
+.bx .fl{top:100%;height:var(--d);transform-origin:50% 0;transform:rotateX(90deg);background:linear-gradient(#8f959f,#dfe4ea);border:calc(var(--w)*.012) solid #17181c;overflow:hidden}
+.bx .fl::after{content:"";position:absolute;inset:0;background:radial-gradient(8% 14% at 22% 40%,#7d838d 60%,transparent 62%),radial-gradient(5% 9% at 60% 62%,#868c96 60%,transparent 62%),radial-gradient(6% 10% at 82% 30%,#7f858f 60%,transparent 62%),radial-gradient(4% 7% at 42% 76%,#8a909a 60%,transparent 62%)}
+.bx .fp{top:100%;height:var(--e);transform:translateZ(var(--d));background:linear-gradient(#25272d,#0d0e11);box-shadow:inset 0 1px 0 #555}
+.bx .sd{top:100%;left:100%;width:var(--d);height:var(--e);transform-origin:0 0;transform:rotateY(-90deg);background:linear-gradient(90deg,#0a0b0d,#1b1d22)}
+.bx .gs{left:-15%;width:130%;top:calc(100% + var(--e));height:calc(var(--d)*1.7);transform-origin:50% 0;transform:rotateX(90deg);background:radial-gradient(closest-side,rgba(0,0,0,.7),transparent)}
+
+/* full photo of a finished mockup */
+.fp{width:100%;height:100%}.fp img{width:100%;height:100%;object-fit:cover}
+/* canvas tote bag */
+.b-sky{background:radial-gradient(90% 90% at 50% 25%,#a9d3f2,#5993ce 65%,#364fa2)}
+.tt-b{position:relative;height:66cqh;aspect-ratio:.92;margin-top:24cqh}
+.tt-b::before,.tt-b::after{content:"";position:absolute;left:27%;width:46%;height:46%;bottom:93%;border:2.2cqh solid #e9e2d2;border-bottom:0;border-radius:50% 50% 0 0/85% 85% 0 0}
+.tt-b::before{border-color:#c9c0ac;transform:translate(3%,5%)}
+.tt-b>div{position:absolute;inset:0;z-index:1;border-radius:.6cqh .6cqh 2.4cqh 2.4cqh;clip-path:polygon(2% 0,98% 0,100% 97%,97% 100%,3% 100%,0 97%);background:linear-gradient(97deg,rgba(0,0,0,.13),transparent 9% 34%,rgba(0,0,0,.05) 39%,transparent 45% 70%,rgba(0,0,0,.06) 76%,transparent 82% 92%,rgba(0,0,0,.15)),repeating-linear-gradient(0deg,rgba(120,100,60,.07) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(120,100,60,.07) 0 1px,transparent 1px 3px),#f4eee1;display:flex;align-items:center;justify-content:center}
+.tt-b>div::before{content:"";position:absolute;inset:0 0 auto;height:6%;border-bottom:1px dashed rgba(110,90,50,.45);background:rgba(255,255,255,.25)}
+.tt-b>i{position:absolute;left:4%;right:4%;bottom:-3%;height:8%;background:radial-gradient(closest-side,rgba(5,15,50,.65),transparent)}
+.tt-b img{width:74%;height:auto;mix-blend-mode:multiply}
+/* business cards */
+.bc{position:relative;width:min(76cqw,118cqh);aspect-ratio:1.5}
+.bc>div{position:absolute;width:66%;aspect-ratio:1.7;border-radius:.8cqw;overflow:hidden;box-shadow:.4cqw .7cqw .8cqw rgba(0,0,0,.3),1.6cqw 2.6cqw 3.4cqw rgba(0,0,0,.35)}
+.bc .bk1{left:0;top:4%;transform:rotate(-9deg)}
+.bc .bk1 img{width:100%;height:100%;object-fit:cover}
+.bc .ft{right:0;bottom:4%;background:linear-gradient(120deg,#d8eefb,#c3e3f5);transform:rotate(-3deg);display:flex;align-items:center;justify-content:center}
+.bc .ft img{height:80%;width:auto}
+/* stickers on a closed laptop */
+.sl{position:relative;width:min(84cqw,122cqh);aspect-ratio:1.45;border-radius:2.4cqw;background:linear-gradient(130deg,#e6e8ec,#b4b9c2 55%,#9ba1ab);box-shadow:inset 0 0 0 .25cqw rgba(255,255,255,.6),0 .8cqw 0 #6d737d,0 4cqw 5cqw rgba(0,0,0,.5);transform:rotate(-4deg)}
+.sl img{position:absolute;filter:drop-shadow(.45cqw 0 0 #fff) drop-shadow(-.45cqw 0 0 #fff) drop-shadow(0 .45cqw 0 #fff) drop-shadow(0 -.45cqw 0 #fff) drop-shadow(.2cqw .5cqw .5cqw rgba(0,0,0,.4))}
+.sl img:nth-child(1){height:61%;left:6%;top:18%;transform:rotate(-7deg)}
+.sl img:nth-child(2){height:44%;right:7%;top:9%;transform:rotate(11deg)}
+.sl img:nth-child(3){height:31%;aspect-ratio:1;object-fit:cover;border-radius:50%;right:5%;bottom:9%;filter:none;border:.7cqw solid #fff;box-shadow:.2cqw .5cqw .7cqw rgba(0,0,0,.4)}
+/* sketchbook cover */
+.nb{position:relative;height:84cqh;aspect-ratio:.74;border-radius:.8cqh 2.4cqh 2.4cqh .8cqh;overflow:hidden;transform:rotate(5deg);box-shadow:.9cqh .9cqh 0 #e9e6dd,1.3cqh 1.3cqh 0 #a9a59a,3cqh 5cqh 6cqh rgba(0,0,0,.5);background:#262524}
+.nb img:first-child{width:100%;height:100%;object-fit:cover}
+.nb::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.12),rgba(0,0,0,.4) 5%,transparent 8%)}
+.nb span{position:absolute;left:22%;right:16%;top:26%;aspect-ratio:1.05;background:#cfe8f7;border-radius:1.2cqh;display:flex;align-items:center;justify-content:center;box-shadow:0 .4cqh 1cqh rgba(0,0,0,.5)}
+.nb span img{width:74%;height:auto}
+/* brown tourist road sign */
+.b-view{background:url(tanomah-view.webp) center/cover}
+.b-view::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(30,14,10,.6))}
+.rs{position:relative;width:min(66cqw,92cqh);margin-top:-14cqh;aspect-ratio:1.5;z-index:1}
+.rs>div{position:absolute;inset:0;z-index:1;background:linear-gradient(160deg,#87502f,#6a3a20);border-radius:1.8cqw;box-shadow:0 0 0 .25cqw #4a2814,0 2cqw 3.5cqw rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+.rs>div::before{content:"";position:absolute;inset:.9cqw;border:.5cqw solid #fff;border-radius:1.2cqw}
+.rs img{width:76%;height:auto}
+.rs>i{position:absolute;top:0;height:90cqh;width:3.2%;background:linear-gradient(90deg,#6e747c,#dfe3e8 40%,#7c828b)}
+.rs>i:first-of-type{left:18%}.rs>i:last-of-type{right:18%}
+/* postcards */
+.b-wood{background:repeating-linear-gradient(92deg,rgba(60,30,10,.13) 0 2px,transparent 2px 13px,rgba(60,30,10,.07) 13px 15px,transparent 15px 31px),linear-gradient(120deg,#c79a6c,#9a6a40)}
+.pc{position:relative;width:min(86cqw,122cqh);aspect-ratio:1.42}
+.pc>*{position:absolute;width:64%;aspect-ratio:1.45;background:#fdfbf5;box-shadow:.3cqw .5cqw .7cqw rgba(0,0,0,.3),1.2cqw 2.2cqw 3cqw rgba(0,0,0,.35)}
+.pc>img{left:0;top:2%;border:1cqw solid #fdfbf5;object-fit:cover;transform:rotate(-6deg)}
+.pc>div{right:0;bottom:2%;transform:rotate(4deg);background:linear-gradient(90deg,transparent 53%,#b9ab95 53% 53.4%,transparent 53.4%),#fdfbf5}
+.pc>div::before{content:"";position:absolute;right:6%;width:36%;bottom:14%;height:34%;background:repeating-linear-gradient(transparent 0 calc(33% - 1px),#b9ab95 calc(33% - 1px) 33%)}
+.pc span{position:absolute;right:5%;top:8%;width:27%;aspect-ratio:1.12;background:#dbe9f6;outline:.5cqw dotted #fdfbf5;outline-offset:-.25cqw;box-shadow:0 0 .5cqw rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.pc span img{width:84%;height:auto}
+.pc>div>img{position:absolute;left:6%;top:26%;width:41%;height:auto}
+/* luggage tag on a suitcase */
+.b-case{background:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 2px,rgba(255,255,255,.1) 2px 5px,transparent 5px 44px),linear-gradient(130deg,#4c6b4b,#2c452f)}
+.lt{position:relative;width:min(72cqw,122cqh);aspect-ratio:1.75;transform:rotate(-8deg);filter:drop-shadow(.8cqw 1.6cqw 1.6cqw rgba(0,0,0,.5))}
+.lt>div{position:absolute;inset:0;background:linear-gradient(120deg,#f6ecd9,#e8d6b6);clip-path:polygon(0 0,86% 0,100% 24%,100% 76%,86% 100%,0 100%);display:flex;align-items:center;padding-left:7%}
+.lt img{width:72%;height:auto}
+.lt>i{position:absolute;right:4.5%;top:50%;width:7%;aspect-ratio:1;transform:translateY(-50%);border-radius:50%;background:#2c452f;border:.9cqw solid #a8763f}
+.lt>b{position:absolute;left:92%;top:47%;width:60cqw;height:1.6cqw;border-radius:1cqw;background:linear-gradient(#a8763f,#6d4520);transform:rotate(-24deg);transform-origin:0 50%}
 
 /* project modal */
-.lbtn{cursor:pointer;background:none;font-family:inherit}
 .pm{position:fixed;inset:0;z-index:100;background:rgba(1,7,54,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .35s cubic-bezier(.25,.1,.25,1),visibility .35s}
 .pm.open{opacity:1;visibility:visible}
-.pm-in{max-width:1100px;margin:0 auto;padding:72px 20px 80px;transform:translateY(30px);transition:transform .45s cubic-bezier(.25,.1,.25,1)}
+.pm-in{max-width:1100px;margin:0 auto;padding:80px 20px 80px;transform:translateY(30px);transition:transform .45s cubic-bezier(.25,.1,.25,1)}
 .pm.open .pm-in{transform:none}
-.pm-x{position:fixed;top:16px;right:16px;z-index:101;width:48px;height:48px;border-radius:50%;border:2px solid #D7E2EA;background:rgba(1,7,54,.7);color:#D7E2EA;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+.pm-x{position:fixed;top:16px;left:16px;z-index:101;width:48px;height:48px;border-radius:50%;border:2px solid #D7E2EA;background:rgba(1,7,54,.7);color:#D7E2EA;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
 .pm-x:hover{background:rgba(215,226,234,.15)}
 .pm-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px}
-.pm-num{font-weight:900;line-height:.9;font-size:clamp(3rem,9vw,120px);flex-shrink:0}
-.pm-cat{color:#D7E2EA;opacity:.6;font-weight:300;text-transform:uppercase;letter-spacing:.05em;font-size:.8rem;margin-bottom:6px}
-.pm-name{color:#D7E2EA;font-weight:500;text-transform:uppercase;line-height:1.15;font-size:clamp(1.3rem,3vw,2.6rem)}
-.pm-about{color:#D7E2EA;font-weight:300;line-height:1.75;font-size:clamp(.95rem,1.5vw,1.2rem);max-width:820px;margin-bottom:40px;opacity:.85}
-.pm-label{color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;opacity:.5;margin-bottom:16px}
+.pm-num{font-weight:900;line-height:1.1;font-size:clamp(3rem,8vw,108px);flex-shrink:0}
+.pm-cat{color:#D7E2EA;opacity:.65;font-weight:300;font-size:.85rem;margin-bottom:6px}
+.pm-name{color:#D7E2EA;font-weight:600;line-height:1.5;font-size:clamp(1.3rem,2.8vw,2.3rem)}
+.pm-about{color:#D7E2EA;font-weight:300;line-height:2;font-size:clamp(.95rem,1.4vw,1.12rem);max-width:820px;margin-bottom:40px;opacity:.9}
+.pm-team{color:#D7E2EA;font-weight:500;line-height:1.9;font-size:clamp(.95rem,1.4vw,1.12rem);margin:-20px 0 40px}
+.pm-team:empty{display:none}
+.pm-label{color:#D7E2EA;font-weight:500;font-size:.9rem;opacity:.6;margin-bottom:16px}
 .pm-grid{display:grid;grid-template-columns:1fr;gap:16px}
-.pm-grid .it{border-radius:20px;overflow:hidden;background:#0C0C0C;border:1px solid rgba(215,226,234,.15)}
-.pm-grid .it img,.pm-grid .it video{width:100%;height:auto;display:block}
-.pm-grid .it.vid video{max-height:85vh;width:auto;max-width:100%;margin:0 auto}
-@media(min-width:768px){.pm-in{padding:96px 40px 100px}.pm-grid{grid-template-columns:1fr 1fr;gap:20px}.pm-grid .wide{grid-column:1/-1}.pm-x{top:24px;right:24px;width:56px;height:56px}.pm-head{gap:28px}}
+.pm-grid .sc{border-radius:20px;width:100%;aspect-ratio:4/3}
+@media(min-width:768px){.pm-in{padding:96px 40px 100px}.pm-grid{grid-template-columns:1fr 1fr;gap:20px}.pm-grid .wide{grid-column:1/-1;aspect-ratio:16/9}.pm-x{top:24px;left:24px;width:56px;height:56px}.pm-head{gap:28px}}
 body.lock{overflow:hidden}
 .row img{cursor:zoom-in;transition:transform .3s cubic-bezier(.25,.1,.25,1),filter .3s}
 .row img:hover{transform:scale(1.03);filter:brightness(1.08)}
 .lb{position:fixed;inset:0;z-index:110;background:rgba(1,7,54,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;touch-action:pan-y}
 .lb.open{opacity:1;visibility:visible}
-.lb img{max-width:92vw;max-height:82vh;width:auto;height:auto;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5);transition:opacity .2s}
+.lb img{background:#fff;max-width:92vw;max-height:82vh;width:auto;height:auto;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5);transition:opacity .2s}
 .lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:2px solid #D7E2EA;background:rgba(1,7,54,.7);color:#D7E2EA;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
 .lb-btn:hover{background:rgba(215,226,234,.15)}
-.lb-x{top:16px;right:16px}.lb-prev{left:16px;top:50%;transform:translateY(-50%)}.lb-next{right:16px;top:50%;transform:translateY(-50%)}
-.lb-count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:#D7E2EA;opacity:.7;font-weight:300;letter-spacing:.1em;font-size:.9rem}
+.lb-x{top:16px;left:16px}.lb-prev{right:16px;top:50%;transform:translateY(-50%)}.lb-next{left:16px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:#D7E2EA;opacity:.7;font-weight:300;font-size:.9rem}
 @media(max-width:640px){.lb-prev,.lb-next{top:auto;bottom:12px;transform:none;width:46px;height:46px}.lb-count{bottom:26px}.lb img{max-height:72vh}}
+:focus-visible{outline:3px solid #8fb8ff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.cb{animation:none;transform:perspective(calc(var(--s)*5)) rotateX(-24deg) rotateY(-36deg)}}
 </style>
 </head>
 <body>
 <main>
 <section class="hero">
   <nav class="nav" data-fade data-delay="0" data-y="-20">
-    <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    <a href="#about">نبذة</a><a href="#projects">المشاريع</a><a href="#contact">تواصل</a>
   </nav>
-  <div class="hwrap"><h1 class="grad" data-fade data-delay="0.15" data-y="40">Hi, i'm fay</h1></div>
-  <div class="char"><div data-fade data-delay="0.6" data-y="30"><div class="magnet" id="magnet"><img src="fay-character.webp" alt="Fay — 3D character portrait" draggable="false"></div></div></div>
+  <div class="hwrap"><h1 class="grad" data-fade data-delay="0.15" data-y="40">أهلًا، أنا فيّ</h1></div>
+  <div class="char"><div data-fade data-delay="0.6" data-y="30"><div class="magnet" id="magnet"><img src="fay-character.webp" alt="شخصية فيّ ثلاثية الأبعاد" draggable="false"></div></div></div>
   <div class="hbar">
-    <p data-fade data-delay="0.35" data-y="20">a graphic designer driven by crafting striking and unforgettable projects</p>
-    <div data-fade data-delay="0.5" data-y="20"><a class="cbtn" href="mailto:faalgha00@gmail.com">Contact Me</a></div>
+    <p data-fade data-delay="0.35" data-y="20">تصميم جرافيك بشغف لصنع مشاريع لافتة لا تُنسى</p>
+    <div data-fade data-delay="0.5" data-y="20"><a class="cbtn" href="mailto:faalgha00@gmail.com">تواصل معي</a></div>
   </div>
 </section>
 
@@ -163,93 +294,135 @@ body.lock{overflow:hidden}
 <section class="about" id="about">
   <div class="ab-in">
     <div class="ab-top">
-      <h2 class="h2 grad" data-fade data-delay="0" data-y="40">About me</h2>
-      <p class="atext" id="atext">i'm a graphic design student with three years of university projects, from packaging and book design to typography and branding. outside class, i've been drawing digital illustrations for years, and i bring that same passion into every design. Let's build something incredible together!</p>
+      <h2 class="h2 grad" data-fade data-delay="0" data-y="40">نبذة عني</h2>
+      <p class="atext" id="atext">أدرس التصميم الجرافيكي، وخلفي ثلاث سنوات من المشاريع الجامعية، من تصميم التغليف والكتب إلى التايبوغرافي والهويات البصرية. وخارج القاعة أرسم رسومات رقمية من سنين، وأحمل الشغف نفسه إلى كل تصميم. خلّونا نصنع شيئًا مميزًا معًا!</p>
     </div>
-    <div id="contact" style="display:flex;flex-direction:column;align-items:center;gap:16px"><a class="cbtn" href="mailto:faalgha00@gmail.com">Contact Me</a><a href="mailto:faalgha00@gmail.com" style="color:#D7E2EA;opacity:.7;font-weight:300;letter-spacing:.05em;font-size:clamp(.85rem,1.4vw,1.1rem)">faalgha00@gmail.com</a></div>
+    <div id="contact" style="display:flex;flex-direction:column;align-items:center;gap:16px"><a class="cbtn" href="mailto:faalgha00@gmail.com">تواصل معي</a><a href="mailto:faalgha00@gmail.com" dir="ltr" style="color:#D7E2EA;opacity:.7;font-weight:300;font-size:clamp(.85rem,1.4vw,1.1rem)">faalgha00@gmail.com</a></div>
   </div>
 </section>
 
 <section class="services" id="services">
-  <h2 class="h2" data-fade data-y="40">Services</h2>
+  <h2 class="h2" data-fade data-y="40">الخدمات</h2>
   <div class="slist" id="slist"></div>
 </section>
 
 <section class="projects" id="projects">
-  <h2 class="h2 grad" data-fade data-y="40">Project</h2>
+  <h2 class="h2 grad" data-fade data-y="40">المشاريع</h2>
   <div class="cards" id="cards"></div>
 </section>
 </main>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Drawing viewer">
-  <button class="lb-btn lb-x" id="lb-x" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
-  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous drawing"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
-  <img id="lb-img" alt="Digital illustration by Fay">
-  <button class="lb-btn lb-next" id="lb-next" aria-label="Next drawing"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
-  <div class="lb-count" id="lb-count"></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عارض الصور">
+  <button class="lb-btn lb-x" id="lb-x" aria-label="إغلاق"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="الصورة السابقة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" id="lb-next" aria-label="الصورة التالية"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <div class="lb-count" id="lb-count" dir="ltr"></div>
 </div>
 <div class="pm" id="pm" role="dialog" aria-modal="true" aria-labelledby="pm-name">
-  <button class="pm-x" id="pm-x" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <button class="pm-x" id="pm-x" aria-label="إغلاق"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
   <div class="pm-in">
     <div class="pm-head"><span class="pm-num grad" id="pm-num"></span><div><div class="pm-cat" id="pm-cat"></div><h3 class="pm-name" id="pm-name"></h3></div></div>
     <p class="pm-about" id="pm-about"></p>
-    <div class="pm-label">Gallery</div>
+    <p class="pm-team" id="pm-team"></p>
+    <div class="pm-label">معرض الصور (اضغط أي صورة لعرضها كاملة)</div>
     <div class="pm-grid" id="pm-grid"></div>
   </div>
 </div>
 
 <script>
 const SERVICES=[
- ["Packaging Design","Creative, functional packaging concepts — from sketches to physical prototypes — including sustainable and reusable designs that extend a product's life."],
- ["Editorial & Book Design","Book and publication layouts with strong grids, bold typography, and a clear visual rhythm across every spread."],
- ["Typography","Custom Arabic lettering and type-driven posters that turn letters into the main visual."],
- ["Branding & Logo Design","Crafting cohesive visual identities — from personal logos to full brand systems — that communicate a clear and memorable presence."],
- ["Digital Illustration","Expressive digital paintings and character illustrations with dramatic lighting, mood, and color."]];
+ ["تصميم التغليف","أفكار تغليف مبتكرة وعملية، من السكتش إلى النموذج الملموس، وتشمل تصاميم مستدامة يُعاد استخدامها فيطول عمر المنتج."],
+ ["التصميم التحريري وتصميم الكتب","إخراج الكتب والمطبوعات بشبكات متينة وخطوط جريئة وإيقاع بصري واضح في كل صفحتين متقابلتين."],
+ ["التايبوغرافي","حروف عربية مرسومة خصيصًا وملصقات يصبح فيها الحرف هو العنصر البصري الأساسي."],
+ ["الهوية البصرية وتصميم الشعارات","هويات بصرية متماسكة، من الشعارات الشخصية إلى أنظمة العلامات الكاملة، بحضور واضح يَعلق في الذاكرة."],
+ ["الرسم الرقمي","لوحات رقمية معبّرة ورسم شخصيات بإضاءة درامية ومزاج وألوان غنية."]];
+
+// كل عنصر: [نوع الموكب, الخلفية, [الصور], الوصف البديل]
 const PROJECTS=[
- {name:"LEGO Star Wars Recyclable Packaging",cat:"University — Packaging Design",desc:"A LEGO Star Wars box redesigned to open into a playable diorama and be reused as a desk organizer instead of being thrown away.",link:"lego-starwars-demo.mp4",
-  about:"A redesign of a LEGO Star Wars box built around sustainability. Instead of being thrown away after unboxing, the packaging opens into a snowy battle diorama with a hand-illustrated space backdrop, so the set can be displayed and played with — and part of the box is then reused as a desk organizer for pens and small tools. The project went from concept and illustration to a working physical prototype.",
-  gallery:[{src:"lego-starwars-demo.mp4",video:1,poster:"lego-starwars-2.webp"},{src:"lego-starwars-art.webp",wide:1},{src:"lego-starwars-1.webp"},{src:"lego-starwars-3.webp"},{src:"lego-starwars-4.webp"},{src:"lego-starwars-5.webp"}],
-  i1:{src:"lego-starwars-art.webp",alt:"Space illustration printed inside the LEGO box"},i2:{src:"lego-starwars-1.webp",alt:"Opened LEGO box diorama"},tall:{src:"lego-starwars-demo.mp4",video:true,poster:"lego-starwars-2.webp",alt:"Video demo of the packaging"}},
- {name:"Built for Speed (خُلقت للسرعة)",cat:"University — Editorial / Book Design",desc:"A 48-page Arabic book about iconic supercars — each car gets a line-art cover page, a profile spread, and its exterior and interior design.",link:"book-speed-tall.webp",
-  about:"خُلقت للسرعة (Built for Speed) is a 48-page Arabic editorial book about ten iconic cars: Ferrari, Porsche, Nissan, Chevrolet, McLaren, Bugatti, Koenigsegg, Kia, Cupra and NIO. Each car gets its own color and opens with a hand-drawn line-art page, followed by a profile spread and pages on its exterior and interior design. The layout pairs bold Arabic typography with large car photography.",
-  gallery:[{src:"book-speed-1.webp",wide:1},{src:"book-speed-3.webp",wide:1},{src:"book-speed-tall.webp",wide:1},{src:"book-speed-4.webp",wide:1},{src:"book-speed-5.webp",wide:1},{src:"book-speed-6.webp",wide:1},{src:"book-speed-7.webp",wide:1},{src:"book-speed-2.webp",wide:1}],
-  i1:{src:"book-speed-1.webp",alt:"Book cover"},i2:{src:"book-speed-2.webp",alt:"Bugatti spread"},tall:{src:"book-speed-tall.webp",alt:"Ferrari spread",pos:"right center"}},
- {name:"Befriend Your Enemy (صادقي عدوك)",cat:"University — Packaging Design",desc:"A Creeper-inspired Minecraft cube package that hides a playful surprise inside, turning a game's villain into a friendly gift.",link:"minecraft-pack-tall.webp",
-  about:"صادقي عدوك (Befriend Your Enemy) turns Minecraft's Creeper — the game's most famous villain — into a friendly gift. The cube-shaped box is wrapped in the Creeper's pixel pattern and opens up to reveal a printed, game-themed interior. The chosen product name «مو اليوم» (Not Today) is printed on the side. The flat dielines show both sides of the cube: the Creeper print on the outside, and a starry black inside that reveals a «BOOM!» surprise when opened. The project moved from hand sketches, to a chosen concept, to a finished physical package.",
-  gallery:[{src:"minecraft-pack-tall.webp"},{src:"minecraft-pack-1.webp"},{src:"minecraft-pack-2.webp"},{src:"minecraft-pack-dieline-outside.webp",wide:1},{src:"minecraft-pack-dieline-inside.webp",wide:1},{src:"minecraft-pack-sketch-1.webp"},{src:"minecraft-pack-sketch-2.webp"},{src:"minecraft-pack-sketch-3.webp"}],
-  i1:{src:"minecraft-pack-1.webp",alt:"Minecraft cube package"},i2:{src:"minecraft-pack-2.webp",alt:"Package opened"},tall:{src:"minecraft-pack-tall.webp",alt:"Package with its surprise inside"}},
- {name:"Minecraft Arabic Font & Personal Logo",cat:"University — Typography & Branding",desc:"A pixel-style Arabic typeface inspired by Minecraft blocks, presented as a poster, plus Fay's personal logo.",link:"minecraft-font-poster-tall.webp",
-  about:"A display Arabic typeface inspired by Minecraft's blocky, pixel-based world. Every letter is built from square units that echo the game's cubes, giving the type a playful, digital identity tied to gaming culture, presented here as a typographic poster. The full Arabic alphabet was designed in the same style, shown on its type grid in outline and solid weights. The project also includes Fay's personal logo: her character illustration paired with a hand-lettered wordmark.",
-  gallery:[{src:"minecraft-font-poster-tall.webp"},{src:"fay-logo.webp"},{src:"minecraft-font-sheet-1.webp",wide:1},{src:"minecraft-font-sheet-2.webp",wide:1},{src:"minecraft-font-sheet-3.webp",wide:1},{src:"minecraft-font-sheet-4.webp",wide:1},{src:"minecraft-font-detail.webp",wide:1}],
-  i1:{src:"fay-logo.webp",alt:"Fay Alghamdi personal logo",fit:"contain",bg:"#fff"},i2:{src:"minecraft-font-detail.webp",alt:"Minecraft Arabic font detail"},tall:{src:"minecraft-font-poster-tall.webp",alt:"Minecraft Arabic font poster",pos:"top center"}},
- {name:"Typographic Poster",cat:"University — Typography",desc:"A typographic poster where bold Arabic lettering and illustration work together to deliver a playful message.",
-  about:"A typography course assignment: a poster that blends Arabic lettering with illustration to express its idea more strongly. The phrase «إذا اشتدت عليك المهام شد اللحاف ونام» (when the tasks pile up, pull up the blanket and sleep) is the main visual element. Contrast in letter size and placement highlights the message, while the text wraps around the sleeping character so the image and the letters complete each other. The gallery shows the final design and the four digital sketches that led to it.",
-  gallery:[{src:"typo-poster-final.webp"},{src:"typo-poster-sketch-4.webp"},{src:"typo-poster-sketch-1.webp"},{src:"typo-poster-sketch-2.webp"},{src:"typo-poster-sketch-3.webp"}],
-  i1:{src:"typo-poster-sketch-1.webp",alt:"Typographic poster — digital sketch 1",pos:"top center"},i2:{src:"typo-poster-sketch-3.webp",alt:"Typographic poster — digital sketch 3"},tall:{src:"typo-poster-final.webp",alt:"Typographic poster — final design",pos:"center"}}];
+ {name:"تغليف ليقو حرب النجوم القابل لإعادة التدوير",cat:"مشروع جامعي جماعي | تصميم تغليف",
+  desc:"علبة ليقو حرب النجوم بتصميم جديد: تنفتح لتصير مشهدًا للعب، ثم تُستخدم منظّمًا للمكتب بدل أن تُرمى. مشروع جماعي بالتعاون مع ميرال العمودي.",
+  about:"إعادة تصميم لعلبة ليقو حرب النجوم أساسها الاستدامة. بدل أن تُرمى العلبة بعد فتحها، تتحول إلى مشهد معركة ثلجي بخلفية فضائية مرسومة يدويًا، فيمكن عرض المجموعة واللعب بها داخله. بعد ذلك يُعاد استخدام جزء من العلبة منظّمًا للأقلام والأدوات الصغيرة على المكتب. مرّ المشروع من الفكرة والرسم إلى نموذج حقيقي يعمل.",
+  team:"كان هذا مشروعًا جماعيًا، واشتغلت معي عليه ميرال العمودي.",
+  slots:[["box","space",["lego-starwars-art"],"الرسمة الفضائية داخل العلبة المفتوحة"],["prints","desk",["lego-starwars-1","lego-starwars-5"],"صور النموذج الحقيقي"],["phone","space",["lego-starwars-demo.mp4","lego-starwars-2"],"فيديو يوضح طريقة عمل العلبة"]],
+  gallery:[["phone","space",["lego-starwars-demo.mp4","lego-starwars-2"],"فيديو يوضح طريقة عمل العلبة",1],["box","space",["lego-starwars-art"],"الرسمة الفضائية داخل العلبة المفتوحة",1],["prints","desk",["lego-starwars-3","lego-starwars-1"],"العلبة من الخارج وبعد فتحها"],["prints","desk",["lego-starwars-4","lego-starwars-5"],"كتيّب التركيب ومنظّم الأقلام"]]},
+ {name:"خُلقت للسرعة",cat:"مشروع جامعي | تصميم تحريري وكتب",
+  desc:"كتاب عربي من 48 صفحة عن أشهر السيارات الرياضية، لكل سيارة صفحة افتتاحية مرسومة بالخطوط وصفحات تعريفية وتصميمها الخارجي والداخلي.",
+  about:"«خُلقت للسرعة» كتاب عربي من 48 صفحة عن عشر سيارات شهيرة: فيراري وبورش ونيسان وشفروليه وماكلارين وبوغاتي وكوينيجسيج وكيا وكوبرا ونيو. لكل سيارة لونها الخاص، وتبدأ برسمة خطية يدوية، تليها صفحتان للتعريف بها ثم صفحات لتصميمها الخارجي والداخلي. يجمع الإخراج بين الخط العربي العريض وصور السيارات الكبيرة.",
+  slots:[["cover","stone",["book-speed-1"],"غلاف الكتاب"],["book","desk",["book-speed-2"],"صفحتا بوغاتي"],["book","desk",["book-speed-tall"],"صفحتا فيراري"]],
+  gallery:[["cover","stone",["book-speed-1"],"غلاف الكتاب"],["book","desk",["book-speed-3"],"افتتاحية فيراري المرسومة بالخطوط"],["book","desk",["book-speed-tall"],"صفحتا فيراري",1],["book","desk",["book-speed-4"],"التصميم الخارجي لفيراري"],["book","desk",["book-speed-5"],"صفحتا بورش"],["book","desk",["book-speed-6"],"صفحتا نيسان"],["book","desk",["book-speed-7"],"صفحتا ماكلارين"],["book","desk",["book-speed-2"],"صفحتا بوغاتي",1]]},
+ {name:"صادقي عدوك",cat:"مشروع جامعي | تصميم تغليف",
+  desc:"علبة مكعبة من عالم ماينكرافت مستوحاة من شخصية الكريبر، تخفي مفاجأة مرحة بداخلها. صممتها لأنها تعبّر عن مشاعري أنا، فيّ.",
+  about:"«صادقي عدوك» باكج صممته لأنه يعبّر عن مشاعري أنا، فيّ، من خلال الكريبر، أشهر أشرار ماينكرافت. العلبة مكعبة ومغلّفة بنقشة الكريبر المربعة، وتنفتح على تصميم داخلي مطبوع من أجواء اللعبة. اسم المنتج «مو اليوم» مطبوع على العلبة. ويوضح مخططا القص وجهي العلبة: نقشة الكريبر من الخارج، وخلفية سوداء منثورة بالبكسلات من الداخل تكشف مفاجأة «بوم!» عند الفتح. مرّ المشروع من السكتشات اليدوية إلى اختيار الفكرة ثم العلبة النهائية الملموسة.",
+  slots:[["cube","grass",["minecraft-pack-dieline-outside"],"العلبة المكعبة بنقشة الكريبر"],["papers","mat",["minecraft-pack-dieline-inside"],"مخطط القص من الداخل"],["prints","desk",["minecraft-pack-tall","minecraft-pack-1"],"صور العلبة الحقيقية مفتوحة ومغلقة"]],
+  gallery:[["cube","grass",["minecraft-pack-dieline-outside"],"العلبة المكعبة بنقشة الكريبر",1],["prints","desk",["minecraft-pack-tall","minecraft-pack-1"],"العلبة الحقيقية مفتوحة ومغلقة"],["prints","desk",["minecraft-pack-2"],"العلبة من الداخل"],["papers","mat",["minecraft-pack-dieline-outside"],"مخطط القص من الخارج"],["papers","mat",["minecraft-pack-dieline-inside"],"مخطط القص من الداخل"],["papers","desk",["minecraft-pack-sketch-1","minecraft-pack-sketch-3"],"سكتشات أولية للعلبة"],["papers","desk",["minecraft-pack-sketch-2"],"سكتش أولي للعلبة"]]},
+ {name:"خط ماينكرافت العربي",cat:"مشروع جامعي | تايبوغرافي",
+  desc:"خط عربي بأسلوب البكسل مستوحى من مكعبات ماينكرافت، معروض في ملصق.",
+  about:"خط عربي للعناوين مستوحى من عالم ماينكرافت المبني على المكعبات والبكسل. كل حرف مبني من وحدات مربعة تشبه مكعبات اللعبة، فأخذ الخط طابعًا رقميًا مرحًا مرتبطًا بثقافة الألعاب، وعُرض في ملصق تايبوغرافي. صُممت حروف الأبجدية بالأسلوب نفسه، وتظهر هنا على شبكة الخط وبوزنين: مفرّغ ومصمت.",
+  slots:[["laptop","violet",["minecraft-font-detail"],"الخط معروضًا على شاشة"],["papers","violet",["minecraft-font-sheet-4"],"حروف الخط بوزنيه المفرّغ والمصمت"],["frame","wall",["minecraft-font-poster-tall"],"ملصق خط ماينكرافت معلّقًا على الجدار"]],
+  gallery:[["frame","wall",["minecraft-font-poster-tall"],"ملصق خط ماينكرافت معلّقًا على الجدار",1],["laptop","violet",["minecraft-font-detail"],"الخط معروضًا على شاشة"],["papers","violet",["minecraft-font-sheet-4"],"حروف الخط بوزنيه المفرّغ والمصمت"],["papers","desk",["minecraft-font-sheet-2"],"الحروف الأساسية على شبكة الخط"],["papers","desk",["minecraft-font-sheet-3"],"حروف ماينكرافت على شبكة الخط"],["papers","violet",["minecraft-font-sheet-1"],"اسم الخط مكتوبًا به",1]]},
+ {name:"ملصق تايبوغرافي",cat:"مشروع جامعي | تايبوغرافي",
+  desc:"ملصق تجتمع فيه الحروف العربية العريضة مع الرسم لإيصال رسالة مرحة.",
+  about:"تكليف لمقرر التايبوغرافي: ملصق يدمج الحروف العربية بالرسم ليعبّر عن فكرته بقوة أكبر. عبارة «إذا اشتدت عليك المهام شد اللحاف ونام» هي العنصر البصري الأساسي. يبرز التباين في أحجام الحروف وأماكنها الرسالة، ويلتف النص حول الشخصية النائمة فيكمل كل من الرسم والحروف الآخر. يعرض المعرض التصميم النهائي والسكتشات الرقمية الأربعة التي سبقته.",
+  slots:[["tablet","blue",["typo-poster-sketch-1"],"السكتش الرقمي الأول"],["tablet","blue",["typo-poster-sketch-3"],"السكتش الرقمي الثالث"],["mupi","night",["typo-poster-final"],"الملصق النهائي في لوحة إعلانية مضيئة"]],
+  gallery:[["mupi","night",["typo-poster-final"],"الملصق النهائي في لوحة إعلانية مضيئة",1],["tablet","blue",["typo-poster-sketch-1"],"السكتش الرقمي الأول"],["tablet","blue",["typo-poster-sketch-2"],"السكتش الرقمي الثاني"],["tablet","blue",["typo-poster-sketch-3"],"السكتش الرقمي الثالث"],["tablet","blue",["typo-poster-sketch-4"],"السكتش الرقمي الرابع"]]},
+ {name:"هويتي الشخصية: فيّ الغامدي",cat:"مشروع جامعي | تصميم العلامة والهوية المرئية",
+  desc:"شعار وهوية بصرية تمثّلني: شخصية مرسومة يدويًا بالأزرق ولمسة حمراء، تحت عبارة «بين الفن والجنون».",
+  about:"هوية شخصية أظهرت فيها جزءًا مني داخل التصميم. الشعار شخصية مرسومة يدويًا تعكس جانب الرسم والفن، وخطوطها الحرة غير المنتظمة تعبّر عن حب الخروج عن المألوف. الأزرق لوني الأقرب، ويرمز إلى الهدوء والثقة والخيال، ويضيف الأحمر لمسة من الجرأة والطاقة. تشمل الهوية شعارًا أساسيًا وآخر ثانويًا ونمطًا من النجوم وألوانًا وخطوطًا وتطبيقات على المطبوعات، وعبارتها «بين الفن والجنون».",
+  slots:[["cards","sky",["fay-identity-logo","fay-identity-pattern"],"كروت شخصية بالشعار والنمط"],["stickers","desk",["fay-identity-logo","fay-identity-mark","fay-identity-pattern"],"ستيكرات الشعار على لابتوب"],["tote","sky",["fay-identity-logo"],"الشعار مطبوعًا على شنطة قماش"]],
+  gallery:[["tote","sky",["fay-identity-logo"],"الشعار مطبوعًا على شنطة قماش",1],["cards","sky",["fay-identity-logo","fay-identity-pattern"],"كروت شخصية بالشعار والنمط"],["stickers","desk",["fay-identity-logo","fay-identity-mark","fay-identity-pattern"],"ستيكرات الشعار على لابتوب"],["photo","desk",["fay-identity-stationery"],"مطبوعات الهوية"],["photo","desk",["fay-identity-mug"],"الشعار على كوب"],["photo","desk",["fay-identity-stickers"],"ملصقات دائرية بالشعار والنمط"],["sketchbook","sky",["fay-identity-mark","fay-identity-pattern"],"دفتر رسم بنمط الهوية والشعار الثانوي"],["papers","desk",["fay-identity-sketch-1","fay-identity-sketch-2"],"السكتشات الأولية للشعار"],["papers","sky",["fay-identity-sketch-3"],"السكتش المختار"]]},
+ {name:"هوية تنومة",cat:"مشروع جامعي | تصميم العلامة والهوية المرئية",
+  desc:"تحويل مدينة إلى وجهة: شعار وهوية لمحافظة تنومة الجبلية في عسير، بعبارة «تنومه والقلب لا تلومه».",
+  about:"مشروع لتحويل مدينة إلى وجهة سياحية، اخترت له تنومة، المحافظة الجبلية في منطقة عسير على جبال السروات. جرّدت الجبال بأسلوب بسيط وحديث لأنها أبرز ما يميز المكان، ووضعت الشمس على هيئة قلب في منتصف التكوين لتعكس عبارة «تنومه والقلب لا تلومه». أما الخط المتموج أسفل الجبال فيحاكي الطرق الجبلية المتعرجة ويضيف إحساسًا بالحركة. وصممت للهوية لافتتين خارجيتين، إحداهما بعبارة الترحيب «مرحبًا ألف».",
+  slots:[["tag","case",["tanomah-logo"],"الشعار على بطاقة حقيبة سفر"],["postcard","wood",["tanomah-card-1","tanomah-logo"],"بطاقة بريدية من تنومة وطابع بالشعار"],["sign","view",["tanomah-logo-white"],"الشعار على لوحة طريق سياحية بين الجبال"]],
+  gallery:[["sign","view",["tanomah-logo-white"],"الشعار على لوحة طريق سياحية بين الجبال",1],["photo","desk",["tanomah-pole"],"اللافتتان على عمود إنارة"],["prints","wood",["tanomah-banner-1","tanomah-banner-2"],"تصميم اللافتتين الخارجيتين"],["postcard","wood",["tanomah-card-1","tanomah-logo"],"بطاقة بريدية لبيوت تنومة الحجرية"],["postcard","wood",["tanomah-card-2","tanomah-logo"],"بطاقة بريدية لطريق تنومة الجبلي"],["tag","case",["tanomah-logo"],"الشعار على بطاقة حقيبة سفر"],["papers","desk",["tanomah-white","tanomah-black"],"الشعار بالأبيض والأسود"],["papers","wood",["tanomah-sketch-1"],"السكتش المختار للشعار"],["papers","wood",["tanomah-sketch-2"],"السكتشات الأولية للشعار"]]}];
 
 const pad=n=>String(n).padStart(2,"0");
-const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
 
 // services
 document.getElementById("slist").innerHTML=SERVICES.map(([n,d],i)=>`<div class="sitem" data-fade data-delay="${i*0.1}"><span class="snum">${pad(i+1)}</span><div class="sbody"><h3>${esc(n)}</h3><p>${esc(d)}</p></div></div>`).join("");
 
+// mockups
+const MOCK={
+ book:s=>`<div class="bk">${s[0]}</div>`,
+ cover:s=>`<div class="hc"><i class="sh"></i>${s[0]}<i class="sp"></i><i class="tp"></i></div>`,
+ tablet:s=>`<div class="tb">${s[0]}</div><i class="pen"></i>`,
+ laptop:s=>`<div class="lp"><div class="scr">${s[0]}</div><div class="bs"></div></div>`,
+ frame:s=>`<div class="fr"><div>${s[0]}</div></div>`,
+ mupi:s=>`<div class="mp">${s[0]}<i class="gl2"></i></div>`,
+ prints:s=>`<div class="pr${s[1]?" two":""}">${s.join("")}</div>`,
+ papers:s=>`<div class="pp${s[1]?" two":""}">${s.map(x=>`<span>${x}</span>`).join("")}</div>`,
+ photo:s=>`<div class="fp">${s[0]}</div>`,
+ tote:s=>`<div class="tt-b"><i></i><div>${s[0]}</div></div>`,
+ cards:s=>`<div class="bc"><div class="bk1">${s[1]}</div><div class="ft">${s[0]}</div></div>`,
+ stickers:s=>`<div class="sl">${s.join("")}</div>`,
+ sketchbook:s=>`<div class="nb">${s[1]}<span>${s[0]}</span></div>`,
+ sign:s=>`<div class="rs"><i></i><i></i><div>${s[0]}</div></div>`,
+ postcard:s=>`<div class="pc">${s[0]}<div><span>${s[1]}</span></div></div>`,
+ tag:s=>`<div class="lt"><b></b><div>${s[0]}</div><i></i></div>`,
+ box:s=>`<div class="bx"><i class="gs"></i>${s[0]}<i class="fl"></i><i class="sd"></i><i class="fp"></i></div>`};
+function mock([type,bg,src,alt,wide],cls,controls){
+ let inner,attr="";
+ if(type==="phone")inner=`<div class="ph"><i></i><video src="${src[0]}" poster="${src[1]}.webp" autoplay muted loop playsinline preload="metadata" ${controls?"controls":""} aria-label="${esc(alt)}"></video></div>`;
+ else if(type==="cube"){inner=`<div class="cb"><u></u><b class="f"></b><b class="r"></b><b class="t"></b></div>`;attr=` role="img" aria-label="${esc(alt)}"`}
+ else inner=MOCK[type](src.map(s=>`<img src="${s}.webp" alt="${esc(alt)}" loading="lazy">`));
+ return `<div class="sc b-${bg} ${cls}${wide?" wide":""}"${attr}>${inner}</div>`}
+
 // projects
-const media=(m,cls)=>{const st=`object-fit:${m.fit||"cover"};object-position:${m.pos||"center"};${m.bg?"background:"+m.bg+";":""}`;
- return m.video?`<video class="m ${cls}" src="${m.src}" poster="${m.poster}" autoplay muted loop playsinline preload="metadata" aria-label="${m.alt}" style="${st}"></video>`
- :`<img class="m ${cls}" src="${m.src}" alt="${esc(m.alt)}" loading="lazy" style="${st}">`};
-document.getElementById("cards").innerHTML=PROJECTS.map((p,i)=>`<div class="cwrap"><div class="card" style="top:${i*28}px">
+document.getElementById("cards").innerHTML=PROJECTS.map((p,i)=>`<div class="cwrap"><div class="card" style="top:${i*20}px">
  <div class="ctop"><div class="cl"><span class="cnum grad">${pad(i+1)}</span><div class="cmeta"><span class="ccat">${esc(p.cat)}</span><h3 class="cname">${esc(p.name)}</h3><p class="cdesc">${esc(p.desc)}</p></div></div>
- <button class="lbtn" type="button" data-p="${i}">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
- <div class="grid"><div class="gl">${media(p.i1,"t1")}${media(p.i2,"t2")}</div><div class="gr">${media(p.tall,"tt")}</div></div></div></div>`).join("");
+ <button class="lbtn" type="button" data-p="${i}">عرض المشروع <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7H7v10"/><path d="M17 17 7 7"/></svg></button></div>
+ <div class="grid"><div class="gl">${mock(p.slots[0],"m t1")}${mock(p.slots[1],"m t2")}</div><div class="gr">${mock(p.slots[2],"m tt")}</div></div></div></div>`).join("");
 
 // marquee
 const D=Array.from({length:17},(_,i)=>`drawing-${pad(i+1)}.webp`);
-const fill=(id,arr)=>{document.getElementById(id).innerHTML=[...arr,...arr,...arr].map(s=>`<img src="${s}" data-d="${D.indexOf(s)}" alt="Digital illustration by Fay" loading="lazy">`).join("")};
+const fill=(id,arr)=>{document.getElementById(id).innerHTML=[...arr,...arr,...arr].map(s=>`<img src="${s}" data-d="${D.indexOf(s)}" alt="رسم رقمي من أعمال فيّ" loading="lazy">`).join("")};
 fill("row1",D.slice(0,9));fill("row2",D.slice(9));
 
-// animated text
-const at=document.getElementById("atext");const txt=at.textContent;const total=txt.length;let k=0;const charEls=[];
-at.innerHTML=txt.split(" ").map((w,wi,ws)=>{const s=w.split("").map(c=>{const idx=k++;return `<span class="c"><span class="ph">${esc(c)}</span><span class="an" data-i="${idx}">${esc(c)}</span></span>`}).join("");k++;return `<span class="w">${s}${wi<ws.length-1?"<span>&nbsp;</span>":""}</span>`}).join("");
-at.querySelectorAll(".an").forEach(e=>charEls.push([e,+e.dataset.i/total]));
+// animated text (كلمة كلمة حتى تبقى الحروف العربية متصلة)
+const at=document.getElementById("atext");const words=at.textContent.split(" ");
+at.innerHTML=words.map(w=>`<span class="w">${esc(w)}</span>`).join(" ");
+const wordEls=[...at.querySelectorAll(".w")];
 
 // fade-in
 document.querySelectorAll("[data-fade]").forEach(el=>{const d=el.dataset;el.style.transform=`translate(${d.x||0}px,${d.y||30}px)`;el.style.transitionDuration=(d.duration||0.7)+"s";el.style.transitionDelay=(d.delay||0)+"s"});
@@ -269,8 +442,8 @@ const cards=[...document.querySelectorAll(".card")];
 function onScroll(){const vh=innerHeight;
  const top=mq.getBoundingClientRect().top+scrollY;const off=(scrollY-top+vh)*0.3;
  r1.style.transform=`translateX(${off-200}px)`;r2.style.transform=`translateX(${-(off-200)}px)`;
- const ar=at.getBoundingClientRect();const p=Math.min(1,Math.max(0,(0.8*vh-ar.top)/(ar.height+0.6*vh)));
- for(const [e,s] of charEls){const t=Math.min(1,Math.max(0,(p-s)*total));e.style.opacity=0.2+0.8*t}
+ const ar=at.getBoundingClientRect();const p=Math.min(1,Math.max(0,(0.8*vh-ar.top)/(ar.height+0.35*vh)));const wn=wordEls.length;
+ wordEls.forEach((e,i)=>{const t=Math.min(1,Math.max(0,p*wn-i));e.style.opacity=0.2+0.8*t});
  const cr=cardsEl.getBoundingClientRect();const cp=Math.min(1,Math.max(0,-cr.top/(cr.height-vh)));const n=cards.length;
  cards.forEach((c,i)=>{const target=1-(n-1-i)*0.03;const s0=i/n;const t=cp<=s0?0:(cp-s0)/(1-s0);c.style.transform=`scale(${1+(target-1)*t})`});
 }
@@ -281,29 +454,31 @@ const pm=document.getElementById("pm");let lastFocus=null;
 function openP(i){const p=PROJECTS[i];lastFocus=document.activeElement;
  document.getElementById("pm-num").textContent=pad(i+1);document.getElementById("pm-cat").textContent=p.cat;
  document.getElementById("pm-name").textContent=p.name;document.getElementById("pm-about").textContent=p.about;
- document.getElementById("pm-grid").innerHTML=p.gallery.map(g=>g.video
-  ?`<div class="it vid wide"><video src="${g.src}" poster="${g.poster}" controls autoplay muted loop playsinline></video></div>`
-  :`<div class="it${g.wide?" wide":""}"><img src="${g.src}" alt="${esc(p.name)}" loading="lazy"></div>`).join("");
+ document.getElementById("pm-team").textContent=p.team||"";
+ document.getElementById("pm-grid").innerHTML=p.gallery.map(g=>mock(g,"",true)).join("");
  pm.scrollTop=0;pm.classList.add("open");document.body.classList.add("lock");document.getElementById("pm-x").focus();}
 function closeP(){pm.classList.remove("open");document.body.classList.remove("lock");pm.querySelectorAll("video").forEach(v=>v.pause());setTimeout(()=>{if(!pm.classList.contains("open"))document.getElementById("pm-grid").innerHTML=""},400);lastFocus&&lastFocus.focus();}
 document.querySelectorAll(".lbtn[data-p]").forEach(b=>b.addEventListener("click",()=>openP(+b.dataset.p)));
 document.getElementById("pm-x").addEventListener("click",closeP);
 pm.addEventListener("click",e=>{if(e.target===pm||e.target.classList.contains("pm-in"))closeP()});
-addEventListener("keydown",e=>{if(e.key==="Escape"&&pm.classList.contains("open"))closeP()});
 
-// drawing lightbox
-const lb=document.getElementById("lb"),lbImg=document.getElementById("lb-img");let cur=0,lbFocus=null;
-function showD(i){cur=(i+D.length)%D.length;lbImg.style.opacity=0;lbImg.onload=()=>{lbImg.style.opacity=1};lbImg.src=D[cur];document.getElementById("lb-count").textContent=`${cur+1} / ${D.length}`;}
-function openD(i){lbFocus=document.activeElement;showD(i);lb.classList.add("open");document.body.classList.add("lock");document.getElementById("lb-x").focus();}
-function closeD(){lb.classList.remove("open");document.body.classList.remove("lock");lbFocus&&lbFocus.focus();}
-document.querySelectorAll(".row img").forEach(im=>im.addEventListener("click",()=>openD(+im.dataset.d)));
+// lightbox (الرسومات وصور المشاريع الأصلية)
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lb-img");let L=D,cur=0,lbFocus=null;
+function showD(i){cur=(i+L.length)%L.length;lbImg.style.opacity=0;lbImg.onload=()=>{lbImg.style.opacity=1};lbImg.src=L[cur];document.getElementById("lb-count").textContent=`${cur+1} / ${L.length}`;}
+function openD(list,i,alt){L=list;lbImg.alt=alt;lbFocus=document.activeElement;showD(i);lb.classList.add("open");document.body.classList.add("lock");document.getElementById("lb-x").focus();}
+function closeD(){lb.classList.remove("open");if(!pm.classList.contains("open"))document.body.classList.remove("lock");lbFocus&&lbFocus.focus();}
+document.querySelectorAll(".row img").forEach(im=>im.addEventListener("click",()=>openD(D,+im.dataset.d,"رسم رقمي من أعمال فيّ")));
+document.addEventListener("click",e=>{const im=e.target.closest(".sc img");if(!im)return;
+ const all=[...im.closest(".pm-grid,.grid").querySelectorAll(".sc img")].map(x=>x.getAttribute("src").replace("-logo-white","-logo"));const s=im.getAttribute("src").replace("-logo-white","-logo");openD([...new Set(all)],[...new Set(all)].indexOf(s),im.alt)});
 document.getElementById("lb-x").addEventListener("click",closeD);
 document.getElementById("lb-prev").addEventListener("click",e=>{e.stopPropagation();showD(cur-1)});
 document.getElementById("lb-next").addEventListener("click",e=>{e.stopPropagation();showD(cur+1)});
 lb.addEventListener("click",e=>{if(e.target===lb)closeD()});
-addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")closeD();if(e.key==="ArrowRight")showD(cur+1);if(e.key==="ArrowLeft")showD(cur-1)});
+addEventListener("keydown",e=>{
+ if(lb.classList.contains("open")){if(e.key==="Escape")closeD();if(e.key==="ArrowLeft")showD(cur+1);if(e.key==="ArrowRight")showD(cur-1);return}
+ if(e.key==="Escape"&&pm.classList.contains("open"))closeP()});
 let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
-lb.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)showD(cur+(dx<0?1:-1));tx=null},{passive:true});
+lb.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)showD(cur+(dx>0?1:-1));tx=null},{passive:true});
 </script>
 </body>
 </html>
