@@ -273,19 +273,35 @@ body.lock{overflow:hidden}
 @media(max-width:640px){.lb-prev,.lb-next{top:auto;bottom:12px;transform:none;width:46px;height:46px}.lb-count{bottom:26px}.lb img{max-height:72vh}}
 :focus-visible{outline:3px solid #8fb8ff;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.cb{animation:none;transform:perspective(calc(var(--s)*5)) rotateX(-24deg) rotateY(-36deg)}}
+/* contact chooser */
+.cbtn{border:0;font-family:inherit;cursor:pointer}
+.ct{position:fixed;inset:0;margin:auto;width:min(440px,calc(100vw - 32px));height:fit-content;border:2px solid #D7E2EA;border-radius:32px;background:#010736;color:#D7E2EA;padding:28px 24px 24px}
+.ct::backdrop{background:rgba(1,7,54,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ct[open]{animation:ctin .3s cubic-bezier(.25,.1,.25,1)}
+@keyframes ctin{from{opacity:0;transform:translateY(20px)}}
+.ct-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.ct h2{font-weight:700;font-size:1.35rem;line-height:1.6}
+.ct-x{width:44px;height:44px;border-radius:50%;border:2px solid #D7E2EA;background:none;color:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ct-o{display:flex;align-items:center;gap:16px;padding:16px;border-radius:20px;border:1px solid rgba(215,226,234,.3);color:inherit;transition:background .2s,border-color .2s}
+.ct-o+.ct-o{margin-top:12px}
+.ct-o:hover,.ct-x:hover{background:rgba(215,226,234,.12);border-color:#D7E2EA}
+.ct-o svg{flex-shrink:0;width:48px;height:48px;padding:12px;border-radius:14px;color:#fff;background:linear-gradient(123deg,#18011F 7%,#B600A8 50%,#7621B0)}
+.ct-o b{display:block;font-weight:600;font-size:1.05rem;line-height:1.7}
+.ct-o span{display:block;font-weight:300;font-size:.9rem;opacity:.8;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.ct[open]{animation:none}}
 </style>
 </head>
 <body>
 <main>
 <section class="hero">
   <nav class="nav" data-fade data-delay="0" data-y="-20">
-    <a href="#about">نبذة</a><a href="#projects">المشاريع</a><a href="#contact">تواصل</a>
+    <a href="#about">نبذة</a><a href="#projects">المشاريع</a><a href="#contact" data-contact>تواصل</a>
   </nav>
   <div class="hwrap"><h1 class="grad" data-fade data-delay="0.15" data-y="40">أهلًا، أنا فيّ</h1></div>
   <div class="char"><div data-fade data-delay="0.6" data-y="30"><div class="magnet" id="magnet"><img src="fay-character.webp" alt="شخصية فيّ ثلاثية الأبعاد" draggable="false"></div></div></div>
   <div class="hbar">
     <p data-fade data-delay="0.35" data-y="20">تصميم جرافيك بشغف لصنع مشاريع لافتة لا تُنسى</p>
-    <div data-fade data-delay="0.5" data-y="20"><a class="cbtn" href="mailto:faalgha00@gmail.com">تواصل معي</a></div>
+    <div data-fade data-delay="0.5" data-y="20"><button class="cbtn" type="button" data-contact aria-haspopup="dialog">تواصل معي</button></div>
   </div>
 </section>
 
@@ -297,7 +313,7 @@ body.lock{overflow:hidden}
       <h2 class="h2 grad" data-fade data-delay="0" data-y="40">نبذة عني</h2>
       <p class="atext" id="atext">أدرس التصميم الجرافيكي، واشتغلت خلال ثلاث سنوات على مشاريع جامعية متنوعة، من تصميم التغليف والكتب إلى التايبوغرافي والهويات البصرية. وبعيدًا عن الدراسة، أمارس الرسم الرقمي منذ سنوات، وأحمل الشغف نفسه إلى كل تصميم. خلّونا نصنع شيئًا مميزًا معًا!</p>
     </div>
-    <div id="contact" style="display:flex;flex-direction:column;align-items:center;gap:16px"><a class="cbtn" href="mailto:faalgha00@gmail.com">تواصل معي</a><a href="mailto:faalgha00@gmail.com" dir="ltr" style="color:#D7E2EA;opacity:.7;font-weight:300;font-size:clamp(.85rem,1.4vw,1.1rem)">faalgha00@gmail.com</a><a href="https://www.instagram.com/blueandfay/" target="_blank" rel="noopener" style="color:#D7E2EA;opacity:.7;font-weight:300;font-size:clamp(.85rem,1.4vw,1.1rem)">إنستقرام: <bdi dir="ltr">@blueandfay</bdi></a></div>
+    <div id="contact" style="display:flex;flex-direction:column;align-items:center;gap:16px"><button class="cbtn" type="button" data-contact aria-haspopup="dialog">تواصل معي</button><a href="mailto:faalgha00@gmail.com" dir="ltr" style="color:#D7E2EA;opacity:.7;font-weight:300;font-size:clamp(.85rem,1.4vw,1.1rem)">faalgha00@gmail.com</a><a href="https://www.instagram.com/blueandfay/" target="_blank" rel="noopener" style="color:#D7E2EA;opacity:.7;font-weight:300;font-size:clamp(.85rem,1.4vw,1.1rem)">إنستقرام: <bdi dir="ltr">@blueandfay</bdi></a></div>
   </div>
 </section>
 
@@ -328,6 +344,12 @@ body.lock{overflow:hidden}
     <div class="pm-grid" id="pm-grid"></div>
   </div>
 </div>
+
+<dialog class="ct" id="ct" aria-labelledby="ct-t">
+  <div class="ct-top"><h2 id="ct-t">اختر طريقة التواصل</h2><button class="ct-x" id="ct-x" type="button" aria-label="إغلاق"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+  <a class="ct-o" href="mailto:faalgha00@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg><div><b>البريد الإلكتروني</b><span><bdi dir="ltr">faalgha00@gmail.com</bdi></span></div></a>
+  <a class="ct-o" href="https://www.instagram.com/blueandfay/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg><div><b>إنستقرام</b><span><bdi dir="ltr">@blueandfay</bdi></span></div></a>
+</dialog>
 
 <script>
 const SERVICES=[
@@ -461,6 +483,13 @@ function closeP(){pm.classList.remove("open");document.body.classList.remove("lo
 document.querySelectorAll(".lbtn[data-p]").forEach(b=>b.addEventListener("click",()=>openP(+b.dataset.p)));
 document.getElementById("pm-x").addEventListener("click",closeP);
 pm.addEventListener("click",e=>{if(e.target===pm||e.target.classList.contains("pm-in"))closeP()});
+
+// contact chooser
+const ct=document.getElementById("ct");
+document.querySelectorAll("[data-contact]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();ct.showModal();document.body.classList.add("lock")}));
+document.getElementById("ct-x").addEventListener("click",()=>ct.close());
+ct.addEventListener("click",e=>{if(e.target===ct){const r=ct.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)ct.close()}else if(e.target.closest(".ct-o"))ct.close()});
+ct.addEventListener("close",()=>document.body.classList.remove("lock"));
 
 // lightbox (الرسومات وصور المشاريع الأصلية)
 const lb=document.getElementById("lb"),lbImg=document.getElementById("lb-img");let L=D,cur=0,lbFocus=null;
